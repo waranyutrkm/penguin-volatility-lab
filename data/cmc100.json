@@ -1,9 +1,9 @@
 {
   "data": {
-    "value": 115.47,
-    "value_24h_percentage_change": -1.23,
-    "last_update": "2026-11-29T04:50:00.000Z",
-    "next_update": "2026-11-29T04:55:00.000Z",
+    "value": 117.3,
+    "value_24h_percentage_change": 1.49,
+    "last_update": "2026-11-30T05:30:00.000Z",
+    "next_update": "2026-11-30T05:35:00.000Z",
     "constituents": [
       {
         "id": 1,
@@ -17,77 +17,77 @@
         "name": "Ethereum",
         "symbol": "ETH",
         "url": "https://coinmarketcap.com/currencies/ethereum",
-        "weight": 11.47
+        "weight": 11.52
       },
       {
         "id": 1839,
         "name": "BNB",
         "symbol": "BNB",
         "url": "https://coinmarketcap.com/currencies/bnb",
-        "weight": 4.13
+        "weight": 4.11
       },
       {
         "id": 52,
         "name": "XRP",
         "symbol": "XRP",
         "url": "https://coinmarketcap.com/currencies/xrp",
-        "weight": 3.38
+        "weight": 3.36
       },
       {
         "id": 5426,
         "name": "Solana",
         "symbol": "SOL",
         "url": "https://coinmarketcap.com/currencies/solana",
-        "weight": 2.38
+        "weight": 2.39
       },
       {
         "id": 1958,
         "name": "TRON",
         "symbol": "TRX",
         "url": "https://coinmarketcap.com/currencies/tron",
-        "weight": 1.62
+        "weight": 1.59
       },
       {
         "id": 32196,
         "name": "Hyperliquid",
         "symbol": "HYPE",
         "url": "https://coinmarketcap.com/currencies/hyperliquid",
-        "weight": 0.9
+        "weight": 0.95
       },
       {
         "id": 1437,
         "name": "Zcash",
         "symbol": "ZEC",
         "url": "https://coinmarketcap.com/currencies/zcash",
-        "weight": 0.7
+        "weight": 0.73
       },
       {
         "id": 74,
         "name": "Dogecoin",
         "symbol": "DOGE",
         "url": "https://coinmarketcap.com/currencies/dogecoin",
-        "weight": 0.5
+        "weight": 0.51
       },
       {
         "id": 3957,
         "name": "UNUS SED LEO",
         "symbol": "LEO",
         "url": "https://coinmarketcap.com/currencies/unus-sed-leo",
-        "weight": 0.48
+        "weight": 0.47
       },
       {
         "id": 328,
         "name": "Monero",
         "symbol": "XMR",
         "url": "https://coinmarketcap.com/currencies/monero",
-        "weight": 0.45
+        "weight": 0.44
       },
       {
         "id": 1975,
         "name": "Chainlink",
         "symbol": "LINK",
         "url": "https://coinmarketcap.com/currencies/chainlink",
-        "weight": 0.4
+        "weight": 0.39
       },
       {
         "id": 2010,
@@ -101,7 +101,7 @@
         "name": "Stellar",
         "symbol": "XLM",
         "url": "https://coinmarketcap.com/currencies/stellar",
-        "weight": 0.25
+        "weight": 0.24
       },
       {
         "id": 1831,
@@ -132,24 +132,17 @@
         "weight": 0.17
       },
       {
-        "id": 7083,
-        "name": "Uniswap",
-        "symbol": "UNI",
-        "url": "https://coinmarketcap.com/currencies/uniswap",
-        "weight": 0.17
-      },
-      {
-        "id": 5176,
-        "name": "Tether Gold",
-        "symbol": "XAUt",
-        "url": "https://coinmarketcap.com/currencies/tether-gold",
-        "weight": 0.16
-      },
-      {
         "id": 11419,
         "name": "Gram (prev. Toncoin)",
         "symbol": "GRAM",
         "url": "https://coinmarketcap.com/currencies/gram",
+        "weight": 0.16
+      },
+      {
+        "id": 7083,
+        "name": "Uniswap",
+        "symbol": "UNI",
+        "url": "https://coinmarketcap.com/currencies/uniswap",
         "weight": 0.16
       },
       {
@@ -158,6 +151,13 @@
         "symbol": "AVAX",
         "url": "https://coinmarketcap.com/currencies/avalanche",
         "weight": 0.16
+      },
+      {
+        "id": 5176,
+        "name": "Tether Gold",
+        "symbol": "XAUt",
+        "url": "https://coinmarketcap.com/currencies/tether-gold",
+        "weight": 0.15
       },
       {
         "id": 20947,
@@ -202,18 +202,18 @@
         "weight": 0.1
       },
       {
-        "id": 3155,
-        "name": "Quant",
-        "symbol": "QNT",
-        "url": "https://coinmarketcap.com/currencies/quant",
-        "weight": 0.1
-      },
-      {
         "id": 35491,
         "name": "MemeCore",
         "symbol": "M",
         "url": "https://coinmarketcap.com/currencies/memecore",
         "weight": 0.1
+      },
+      {
+        "id": 3155,
+        "name": "Quant",
+        "symbol": "QNT",
+        "url": "https://coinmarketcap.com/currencies/quant",
+        "weight": 0.09
       },
       {
         "id": 4705,
@@ -279,6 +279,13 @@
         "weight": 0.07
       },
       {
+        "id": 38849,
+        "name": "Pieverse",
+        "symbol": "PIEVERSE",
+        "url": "https://coinmarketcap.com/currencies/pieverse",
+        "weight": 0.07
+      },
+      {
         "id": 27075,
         "name": "Mantle",
         "symbol": "MNT",
@@ -293,24 +300,10 @@
         "weight": 0.06
       },
       {
-        "id": 34104,
-        "name": "Morpho",
-        "symbol": "MORPHO",
-        "url": "https://coinmarketcap.com/currencies/morpho",
-        "weight": 0.06
-      },
-      {
         "id": 11092,
         "name": "Bitget Token",
         "symbol": "BGB",
         "url": "https://coinmarketcap.com/currencies/bitget-token-new",
-        "weight": 0.06
-      },
-      {
-        "id": 38849,
-        "name": "Pieverse",
-        "symbol": "PIEVERSE",
-        "url": "https://coinmarketcap.com/currencies/pieverse",
         "weight": 0.06
       },
       {
@@ -328,6 +321,13 @@
         "weight": 0.06
       },
       {
+        "id": 29210,
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "url": "https://coinmarketcap.com/currencies/jupiter-ag",
+        "weight": 0.05
+      },
+      {
         "id": 2087,
         "name": "KuCoin Token",
         "symbol": "KCS",
@@ -339,6 +339,13 @@
         "name": "Ethereum Classic",
         "symbol": "ETC",
         "url": "https://coinmarketcap.com/currencies/ethereum-classic",
+        "weight": 0.05
+      },
+      {
+        "id": 34104,
+        "name": "Morpho",
+        "symbol": "MORPHO",
+        "url": "https://coinmarketcap.com/currencies/morpho",
         "weight": 0.05
       },
       {
@@ -368,20 +375,6 @@
         "symbol": "WLD",
         "url": "https://coinmarketcap.com/currencies/worldcoin-org",
         "weight": 0.05
-      },
-      {
-        "id": 29210,
-        "name": "Jupiter",
-        "symbol": "JUP",
-        "url": "https://coinmarketcap.com/currencies/jupiter-ag",
-        "weight": 0.04
-      },
-      {
-        "id": 7226,
-        "name": "Injective",
-        "symbol": "INJ",
-        "url": "https://coinmarketcap.com/currencies/injective",
-        "weight": 0.04
       },
       {
         "id": 5690,
@@ -433,17 +426,17 @@
         "weight": 0.04
       },
       {
-        "id": 7950,
-        "name": "Flare",
-        "symbol": "FLR",
-        "url": "https://coinmarketcap.com/currencies/flare",
-        "weight": 0.03
-      },
-      {
         "id": 7186,
         "name": "Pancake",
         "symbol": "CAKE",
         "url": "https://coinmarketcap.com/currencies/pancakeswap",
+        "weight": 0.03
+      },
+      {
+        "id": 7226,
+        "name": "Injective",
+        "symbol": "INJ",
+        "url": "https://coinmarketcap.com/currencies/injective",
         "weight": 0.03
       },
       {
@@ -468,13 +461,6 @@
         "weight": 0.03
       },
       {
-        "id": 33251,
-        "name": "World Liberty Financial",
-        "symbol": "WLFI",
-        "url": "https://coinmarketcap.com/currencies/world-liberty-financial-wlfi",
-        "weight": 0.03
-      },
-      {
         "id": 4847,
         "name": "Stacks",
         "symbol": "STX",
@@ -486,6 +472,13 @@
         "name": "VeChain",
         "symbol": "VET",
         "url": "https://coinmarketcap.com/currencies/vechain",
+        "weight": 0.02
+      },
+      {
+        "id": 7950,
+        "name": "Flare",
+        "symbol": "FLR",
+        "url": "https://coinmarketcap.com/currencies/flare",
         "weight": 0.02
       },
       {
@@ -608,6 +601,13 @@
         "weight": 0.02
       },
       {
+        "id": 33251,
+        "name": "World Liberty Financial",
+        "symbol": "WLFI",
+        "url": "https://coinmarketcap.com/currencies/world-liberty-financial-wlfi",
+        "weight": 0.02
+      },
+      {
         "id": 2280,
         "name": "Filecoin",
         "symbol": "FIL",
@@ -708,13 +708,13 @@
     ]
   },
   "status": {
-    "timestamp": "2026-11-29T04:54:11.638Z",
+    "timestamp": "2026-11-30T05:31:27.195Z",
     "error_code": "0",
     "error_message": "",
-    "elapsed": 5,
+    "elapsed": 3,
     "credit_count": 1
   },
-  "synced_at": "2026-11-29T04:54:11.337Z",
+  "synced_at": "2026-11-30T05:31:27.009Z",
   "synced_by": "github-actions-daily-cron",
-  "synced_label_th": "29 พ.ย. 2026 11:54 น. (เวลาไทย)"
+  "synced_label_th": "30 พ.ย. 2026 12:31 น. (เวลาไทย)"
 }

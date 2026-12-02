@@ -1,65 +1,65 @@
 {
   "data": {
-    "value": 118.68,
-    "value_24h_percentage_change": 2.53,
-    "last_update": "2026-12-01T13:25:00.000Z",
-    "next_update": "2026-12-01T13:30:00.000Z",
+    "value": 116.72,
+    "value_24h_percentage_change": -1.55,
+    "last_update": "2026-12-02T19:30:00.000Z",
+    "next_update": "2026-12-02T19:35:00.000Z",
     "constituents": [
       {
         "id": 1,
         "name": "Bitcoin",
         "symbol": "BTC",
         "url": "https://coinmarketcap.com/currencies/bitcoin",
-        "weight": 67.94
+        "weight": 67.86
       },
       {
         "id": 1027,
         "name": "Ethereum",
         "symbol": "ETH",
         "url": "https://coinmarketcap.com/currencies/ethereum",
-        "weight": 11.58
+        "weight": 11.57
       },
       {
         "id": 1839,
         "name": "BNB",
         "symbol": "BNB",
         "url": "https://coinmarketcap.com/currencies/bnb",
-        "weight": 4.1
+        "weight": 4.2
       },
       {
         "id": 52,
         "name": "XRP",
         "symbol": "XRP",
         "url": "https://coinmarketcap.com/currencies/xrp",
-        "weight": 3.35
+        "weight": 3.37
       },
       {
         "id": 5426,
         "name": "Solana",
         "symbol": "SOL",
         "url": "https://coinmarketcap.com/currencies/solana",
-        "weight": 2.42
+        "weight": 2.43
       },
       {
         "id": 1958,
         "name": "TRON",
         "symbol": "TRX",
         "url": "https://coinmarketcap.com/currencies/tron",
-        "weight": 1.54
+        "weight": 1.56
       },
       {
         "id": 32196,
         "name": "Hyperliquid",
         "symbol": "HYPE",
         "url": "https://coinmarketcap.com/currencies/hyperliquid",
-        "weight": 0.97
+        "weight": 0.95
       },
       {
         "id": 1437,
         "name": "Zcash",
         "symbol": "ZEC",
         "url": "https://coinmarketcap.com/currencies/zcash",
-        "weight": 0.8
+        "weight": 0.76
       },
       {
         "id": 74,
@@ -80,7 +80,7 @@
         "name": "Monero",
         "symbol": "XMR",
         "url": "https://coinmarketcap.com/currencies/monero",
-        "weight": 0.4
+        "weight": 0.41
       },
       {
         "id": 1975,
@@ -115,7 +115,7 @@
         "name": "NEAR Protocol",
         "symbol": "NEAR",
         "url": "https://coinmarketcap.com/currencies/near-protocol",
-        "weight": 0.24
+        "weight": 0.23
       },
       {
         "id": 2,
@@ -139,13 +139,6 @@
         "weight": 0.17
       },
       {
-        "id": 11419,
-        "name": "Gram (prev. Toncoin)",
-        "symbol": "GRAM",
-        "url": "https://coinmarketcap.com/currencies/gram",
-        "weight": 0.16
-      },
-      {
         "id": 5805,
         "name": "Avalanche",
         "symbol": "AVAX",
@@ -164,6 +157,13 @@
         "name": "Tether Gold",
         "symbol": "XAUt",
         "url": "https://coinmarketcap.com/currencies/tether-gold",
+        "weight": 0.15
+      },
+      {
+        "id": 11419,
+        "name": "Gram (prev. Toncoin)",
+        "symbol": "GRAM",
+        "url": "https://coinmarketcap.com/currencies/gram",
         "weight": 0.15
       },
       {
@@ -321,13 +321,6 @@
         "weight": 0.06
       },
       {
-        "id": 29210,
-        "name": "Jupiter",
-        "symbol": "JUP",
-        "url": "https://coinmarketcap.com/currencies/jupiter-ag",
-        "weight": 0.05
-      },
-      {
         "id": 2087,
         "name": "KuCoin Token",
         "symbol": "KCS",
@@ -356,10 +349,10 @@
         "weight": 0.05
       },
       {
-        "id": 39064,
-        "name": "Midnight",
-        "symbol": "NIGHT",
-        "url": "https://coinmarketcap.com/currencies/midnight-network",
+        "id": 28321,
+        "name": "Polygon (prev. MATIC)",
+        "symbol": "POL",
+        "url": "https://coinmarketcap.com/currencies/polygon-ecosystem-token",
         "weight": 0.05
       },
       {
@@ -377,6 +370,13 @@
         "weight": 0.05
       },
       {
+        "id": 29210,
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "url": "https://coinmarketcap.com/currencies/jupiter-ag",
+        "weight": 0.04
+      },
+      {
         "id": 5690,
         "name": "Render",
         "symbol": "RENDER",
@@ -384,10 +384,10 @@
         "weight": 0.04
       },
       {
-        "id": 28321,
-        "name": "Polygon (prev. MATIC)",
-        "symbol": "POL",
-        "url": "https://coinmarketcap.com/currencies/polygon-ecosystem-token",
+        "id": 39064,
+        "name": "Midnight",
+        "symbol": "NIGHT",
+        "url": "https://coinmarketcap.com/currencies/midnight-network",
         "weight": 0.04
       },
       {
@@ -451,6 +451,13 @@
         "name": "Pi",
         "symbol": "PI",
         "url": "https://coinmarketcap.com/currencies/pi",
+        "weight": 0.03
+      },
+      {
+        "id": 29814,
+        "name": "ether.fi",
+        "symbol": "ETHFI",
+        "url": "https://coinmarketcap.com/currencies/ether-fi-ethfi",
         "weight": 0.03
       },
       {
@@ -556,13 +563,6 @@
         "name": "Sei",
         "symbol": "SEI",
         "url": "https://coinmarketcap.com/currencies/sei",
-        "weight": 0.02
-      },
-      {
-        "id": 29814,
-        "name": "ether.fi",
-        "symbol": "ETHFI",
-        "url": "https://coinmarketcap.com/currencies/ether-fi-ethfi",
         "weight": 0.02
       },
       {
@@ -708,13 +708,13 @@
     ]
   },
   "status": {
-    "timestamp": "2026-12-01T13:27:26.910Z",
+    "timestamp": "2026-12-02T19:31:13.527Z",
     "error_code": "0",
     "error_message": "",
-    "elapsed": 3,
+    "elapsed": 4,
     "credit_count": 1
   },
-  "synced_at": "2026-12-01T13:27:26.575Z",
+  "synced_at": "2026-12-02T19:31:13.278Z",
   "synced_by": "github-actions-daily-cron",
-  "synced_label_th": "1 ธ.ค. 2026 20:27 น. (เวลาไทย)"
+  "synced_label_th": "3 ธ.ค. 2026 02:31 น. (เวลาไทย)"
 }

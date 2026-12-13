@@ -1,23 +1,23 @@
 {
   "data": {
-    "value": 95.54,
-    "value_24h_percentage_change": 1.79,
-    "last_update": "2026-12-12T13:10:00.000Z",
-    "next_update": "2026-12-12T13:15:00.000Z",
+    "value": 95.61,
+    "value_24h_percentage_change": 0.25,
+    "last_update": "2026-12-13T11:00:00.000Z",
+    "next_update": "2026-12-13T11:05:00.000Z",
     "constituents": [
       {
         "id": 1,
         "name": "Bitcoin",
         "symbol": "BTC",
         "url": "https://coinmarketcap.com/currencies/bitcoin",
-        "weight": 66.28
+        "weight": 66.15
       },
       {
         "id": 1027,
         "name": "Ethereum",
         "symbol": "ETH",
         "url": "https://coinmarketcap.com/currencies/ethereum",
-        "weight": 12.37
+        "weight": 12.41
       },
       {
         "id": 1839,
@@ -31,42 +31,42 @@
         "name": "XRP",
         "symbol": "XRP",
         "url": "https://coinmarketcap.com/currencies/xrp",
-        "weight": 3.45
+        "weight": 3.43
       },
       {
         "id": 5426,
         "name": "Solana",
         "symbol": "SOL",
         "url": "https://coinmarketcap.com/currencies/solana",
-        "weight": 2.37
+        "weight": 2.36
       },
       {
         "id": 1958,
         "name": "TRON",
         "symbol": "TRX",
         "url": "https://coinmarketcap.com/currencies/tron",
-        "weight": 1.78
+        "weight": 1.8
       },
       {
         "id": 32196,
         "name": "Hyperliquid",
         "symbol": "HYPE",
         "url": "https://coinmarketcap.com/currencies/hyperliquid",
-        "weight": 1.04
+        "weight": 1.05
       },
       {
         "id": 1437,
         "name": "Zcash",
         "symbol": "ZEC",
         "url": "https://coinmarketcap.com/currencies/zcash",
-        "weight": 0.87
+        "weight": 0.84
       },
       {
         "id": 3957,
         "name": "UNUS SED LEO",
         "symbol": "LEO",
         "url": "https://coinmarketcap.com/currencies/unus-sed-leo",
-        "weight": 0.59
+        "weight": 0.61
       },
       {
         "id": 74,
@@ -80,7 +80,7 @@
         "name": "Monero",
         "symbol": "XMR",
         "url": "https://coinmarketcap.com/currencies/monero",
-        "weight": 0.43
+        "weight": 0.45
       },
       {
         "id": 1975,
@@ -122,7 +122,7 @@
         "name": "Litecoin",
         "symbol": "LTC",
         "url": "https://coinmarketcap.com/currencies/litecoin",
-        "weight": 0.21
+        "weight": 0.22
       },
       {
         "id": 5176,
@@ -146,6 +146,13 @@
         "weight": 0.18
       },
       {
+        "id": 7083,
+        "name": "Uniswap",
+        "symbol": "UNI",
+        "url": "https://coinmarketcap.com/currencies/uniswap",
+        "weight": 0.17
+      },
+      {
         "id": 20947,
         "name": "Sui",
         "symbol": "SUI",
@@ -160,25 +167,11 @@
         "weight": 0.16
       },
       {
-        "id": 7083,
-        "name": "Uniswap",
-        "symbol": "UNI",
-        "url": "https://coinmarketcap.com/currencies/uniswap",
-        "weight": 0.16
-      },
-      {
         "id": 4642,
         "name": "Hedera",
         "symbol": "HBAR",
         "url": "https://coinmarketcap.com/currencies/hedera",
-        "weight": 0.14
-      },
-      {
-        "id": 3897,
-        "name": "OKB",
-        "symbol": "OKB",
-        "url": "https://coinmarketcap.com/currencies/okb",
-        "weight": 0.13
+        "weight": 0.15
       },
       {
         "id": 5994,
@@ -192,6 +185,13 @@
         "name": "Cronos",
         "symbol": "CRO",
         "url": "https://coinmarketcap.com/currencies/cronos",
+        "weight": 0.12
+      },
+      {
+        "id": 3897,
+        "name": "OKB",
+        "symbol": "OKB",
+        "url": "https://coinmarketcap.com/currencies/okb",
         "weight": 0.12
       },
       {
@@ -209,6 +209,20 @@
         "weight": 0.11
       },
       {
+        "id": 3155,
+        "name": "Quant",
+        "symbol": "QNT",
+        "url": "https://coinmarketcap.com/currencies/quant",
+        "weight": 0.1
+      },
+      {
+        "id": 7278,
+        "name": "Aave",
+        "symbol": "AAVE",
+        "url": "https://coinmarketcap.com/currencies/aave",
+        "weight": 0.1
+      },
+      {
         "id": 24478,
         "name": "Pepe",
         "symbol": "PEPE",
@@ -216,17 +230,17 @@
         "weight": 0.1
       },
       {
-        "id": 3155,
-        "name": "Quant",
-        "symbol": "QNT",
-        "url": "https://coinmarketcap.com/currencies/quant",
-        "weight": 0.09
+        "id": 38849,
+        "name": "Pieverse",
+        "symbol": "PIEVERSE",
+        "url": "https://coinmarketcap.com/currencies/pieverse",
+        "weight": 0.1
       },
       {
-        "id": 7278,
-        "name": "Aave",
-        "symbol": "AAVE",
-        "url": "https://coinmarketcap.com/currencies/aave",
+        "id": 5488,
+        "name": "JUST",
+        "symbol": "JST",
+        "url": "https://coinmarketcap.com/currencies/just",
         "weight": 0.09
       },
       {
@@ -237,13 +251,6 @@
         "weight": 0.09
       },
       {
-        "id": 38849,
-        "name": "Pieverse",
-        "symbol": "PIEVERSE",
-        "url": "https://coinmarketcap.com/currencies/pieverse",
-        "weight": 0.09
-      },
-      {
         "id": 30171,
         "name": "Ethena",
         "symbol": "ENA",
@@ -251,10 +258,10 @@
         "weight": 0.09
       },
       {
-        "id": 5488,
-        "name": "JUST",
-        "symbol": "JST",
-        "url": "https://coinmarketcap.com/currencies/just",
+        "id": 36507,
+        "name": "Pump.fun",
+        "symbol": "PUMP",
+        "url": "https://coinmarketcap.com/currencies/pump-fun",
         "weight": 0.08
       },
       {
@@ -265,10 +272,17 @@
         "weight": 0.08
       },
       {
-        "id": 36507,
-        "name": "Pump.fun",
-        "symbol": "PUMP",
-        "url": "https://coinmarketcap.com/currencies/pump-fun",
+        "id": 36341,
+        "name": "Aster",
+        "symbol": "ASTER",
+        "url": "https://coinmarketcap.com/currencies/aster",
+        "weight": 0.08
+      },
+      {
+        "id": 33038,
+        "name": "Sky",
+        "symbol": "SKY",
+        "url": "https://coinmarketcap.com/currencies/sky",
         "weight": 0.07
       },
       {
@@ -279,18 +293,11 @@
         "weight": 0.07
       },
       {
-        "id": 36341,
-        "name": "Aster",
-        "symbol": "ASTER",
-        "url": "https://coinmarketcap.com/currencies/aster",
+        "id": 6636,
+        "name": "Polkadot",
+        "symbol": "DOT",
+        "url": "https://coinmarketcap.com/currencies/polkadot-new",
         "weight": 0.07
-      },
-      {
-        "id": 33038,
-        "name": "Sky",
-        "symbol": "SKY",
-        "url": "https://coinmarketcap.com/currencies/sky",
-        "weight": 0.06
       },
       {
         "id": 34104,
@@ -321,11 +328,11 @@
         "weight": 0.06
       },
       {
-        "id": 6636,
-        "name": "Polkadot",
-        "symbol": "DOT",
-        "url": "https://coinmarketcap.com/currencies/polkadot-new",
-        "weight": 0.06
+        "id": 29210,
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "url": "https://coinmarketcap.com/currencies/jupiter-ag",
+        "weight": 0.05
       },
       {
         "id": 1321,
@@ -349,10 +356,10 @@
         "weight": 0.05
       },
       {
-        "id": 4269,
-        "name": "GateToken",
-        "symbol": "GT",
-        "url": "https://coinmarketcap.com/currencies/gatetoken",
+        "id": 20396,
+        "name": "Kaspa",
+        "symbol": "KAS",
+        "url": "https://coinmarketcap.com/currencies/kaspa",
         "weight": 0.05
       },
       {
@@ -370,10 +377,10 @@
         "weight": 0.05
       },
       {
-        "id": 29210,
-        "name": "Jupiter",
-        "symbol": "JUP",
-        "url": "https://coinmarketcap.com/currencies/jupiter-ag",
+        "id": 7186,
+        "name": "Pancake",
+        "symbol": "CAKE",
+        "url": "https://coinmarketcap.com/currencies/pancakeswap",
         "weight": 0.04
       },
       {
@@ -405,6 +412,13 @@
         "weight": 0.04
       },
       {
+        "id": 26997,
+        "name": "LayerZero",
+        "symbol": "ZRO",
+        "url": "https://coinmarketcap.com/currencies/layerzero",
+        "weight": 0.04
+      },
+      {
         "id": 39064,
         "name": "Midnight",
         "symbol": "NIGHT",
@@ -412,10 +426,10 @@
         "weight": 0.04
       },
       {
-        "id": 20396,
-        "name": "Kaspa",
-        "symbol": "KAS",
-        "url": "https://coinmarketcap.com/currencies/kaspa",
+        "id": 4269,
+        "name": "GateToken",
+        "symbol": "GT",
+        "url": "https://coinmarketcap.com/currencies/gatetoken",
         "weight": 0.04
       },
       {
@@ -426,6 +440,13 @@
         "weight": 0.04
       },
       {
+        "id": 39125,
+        "name": "Lighter",
+        "symbol": "LIT",
+        "url": "https://coinmarketcap.com/currencies/lighter",
+        "weight": 0.04
+      },
+      {
         "id": 7950,
         "name": "Flare",
         "symbol": "FLR",
@@ -433,24 +454,10 @@
         "weight": 0.03
       },
       {
-        "id": 7186,
-        "name": "Pancake",
-        "symbol": "CAKE",
-        "url": "https://coinmarketcap.com/currencies/pancakeswap",
-        "weight": 0.03
-      },
-      {
         "id": 7226,
         "name": "Injective",
         "symbol": "INJ",
         "url": "https://coinmarketcap.com/currencies/injective",
-        "weight": 0.03
-      },
-      {
-        "id": 26997,
-        "name": "LayerZero",
-        "symbol": "ZRO",
-        "url": "https://coinmarketcap.com/currencies/layerzero",
         "weight": 0.03
       },
       {
@@ -468,10 +475,10 @@
         "weight": 0.03
       },
       {
-        "id": 39125,
-        "name": "Lighter",
-        "symbol": "LIT",
-        "url": "https://coinmarketcap.com/currencies/lighter",
+        "id": 16086,
+        "name": "BitTorrent [New]",
+        "symbol": "BTT",
+        "url": "https://coinmarketcap.com/currencies/bittorrent-new",
         "weight": 0.03
       },
       {
@@ -573,17 +580,10 @@
         "weight": 0.02
       },
       {
-        "id": 38828,
-        "name": "Kite",
-        "symbol": "KITE",
-        "url": "https://coinmarketcap.com/currencies/kite",
-        "weight": 0.02
-      },
-      {
-        "id": 16086,
-        "name": "BitTorrent [New]",
-        "symbol": "BTT",
-        "url": "https://coinmarketcap.com/currencies/bittorrent-new",
+        "id": 28081,
+        "name": "SPX6900",
+        "symbol": "SPX",
+        "url": "https://coinmarketcap.com/currencies/spx6900",
         "weight": 0.02
       },
       {
@@ -671,10 +671,10 @@
         "weight": 0.01
       },
       {
-        "id": 28081,
-        "name": "SPX6900",
-        "symbol": "SPX",
-        "url": "https://coinmarketcap.com/currencies/spx6900",
+        "id": 38828,
+        "name": "Kite",
+        "symbol": "KITE",
+        "url": "https://coinmarketcap.com/currencies/kite",
         "weight": 0.01
       },
       {
@@ -708,13 +708,13 @@
     ]
   },
   "status": {
-    "timestamp": "2026-12-12T13:12:17.489Z",
+    "timestamp": "2026-12-13T11:03:39.162Z",
     "error_code": "0",
     "error_message": "",
-    "elapsed": 12,
+    "elapsed": 2,
     "credit_count": 1
   },
-  "synced_at": "2026-12-12T13:12:17.293Z",
+  "synced_at": "2026-12-13T11:03:38.919Z",
   "synced_by": "github-actions-daily-cron",
-  "synced_label_th": "12 ธ.ค. 2026 20:12 น. (เวลาไทย)"
+  "synced_label_th": "13 ธ.ค. 2026 18:03 น. (เวลาไทย)"
 }

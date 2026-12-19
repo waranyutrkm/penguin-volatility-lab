@@ -1,51 +1,51 @@
 {
   "data": {
-    "value": 90.51,
-    "value_24h_percentage_change": -0.06,
-    "last_update": "2026-12-18T03:25:00.000Z",
-    "next_update": "2026-12-18T03:30:00.000Z",
+    "value": 95.54,
+    "value_24h_percentage_change": 5.63,
+    "last_update": "2026-12-19T03:20:00.000Z",
+    "next_update": "2026-12-19T03:25:00.000Z",
     "constituents": [
       {
         "id": 1,
         "name": "Bitcoin",
         "symbol": "BTC",
         "url": "https://coinmarketcap.com/currencies/bitcoin",
-        "weight": 65.16
+        "weight": 64.94
       },
       {
         "id": 1027,
         "name": "Ethereum",
         "symbol": "ETH",
         "url": "https://coinmarketcap.com/currencies/ethereum",
-        "weight": 12.67
+        "weight": 13.14
       },
       {
         "id": 1839,
         "name": "BNB",
         "symbol": "BNB",
         "url": "https://coinmarketcap.com/currencies/bnb",
-        "weight": 4.14
+        "weight": 4.08
       },
       {
         "id": 52,
         "name": "XRP",
         "symbol": "XRP",
         "url": "https://coinmarketcap.com/currencies/xrp",
-        "weight": 3.55
+        "weight": 3.47
       },
       {
         "id": 5426,
         "name": "Solana",
         "symbol": "SOL",
         "url": "https://coinmarketcap.com/currencies/solana",
-        "weight": 2.4
+        "weight": 2.44
       },
       {
         "id": 1958,
         "name": "TRON",
         "symbol": "TRX",
         "url": "https://coinmarketcap.com/currencies/tron",
-        "weight": 1.93
+        "weight": 1.85
       },
       {
         "id": 32196,
@@ -66,28 +66,28 @@
         "name": "UNUS SED LEO",
         "symbol": "LEO",
         "url": "https://coinmarketcap.com/currencies/unus-sed-leo",
-        "weight": 0.6
+        "weight": 0.57
       },
       {
         "id": 74,
         "name": "Dogecoin",
         "symbol": "DOGE",
         "url": "https://coinmarketcap.com/currencies/dogecoin",
-        "weight": 0.52
+        "weight": 0.54
       },
       {
         "id": 328,
         "name": "Monero",
         "symbol": "XMR",
         "url": "https://coinmarketcap.com/currencies/monero",
-        "weight": 0.49
+        "weight": 0.48
       },
       {
         "id": 1975,
         "name": "Chainlink",
         "symbol": "LINK",
         "url": "https://coinmarketcap.com/currencies/chainlink",
-        "weight": 0.42
+        "weight": 0.43
       },
       {
         "id": 2010,
@@ -101,7 +101,7 @@
         "name": "Stellar",
         "symbol": "XLM",
         "url": "https://coinmarketcap.com/currencies/stellar",
-        "weight": 0.31
+        "weight": 0.3
       },
       {
         "id": 1831,
@@ -129,14 +129,21 @@
         "name": "Canton",
         "symbol": "CC",
         "url": "https://coinmarketcap.com/currencies/canton-network",
-        "weight": 0.21
+        "weight": 0.22
       },
       {
         "id": 5176,
         "name": "Tether Gold",
         "symbol": "XAUt",
         "url": "https://coinmarketcap.com/currencies/tether-gold",
-        "weight": 0.2
+        "weight": 0.19
+      },
+      {
+        "id": 7083,
+        "name": "Uniswap",
+        "symbol": "UNI",
+        "url": "https://coinmarketcap.com/currencies/uniswap",
+        "weight": 0.19
       },
       {
         "id": 5805,
@@ -146,25 +153,11 @@
         "weight": 0.19
       },
       {
-        "id": 7083,
-        "name": "Uniswap",
-        "symbol": "UNI",
-        "url": "https://coinmarketcap.com/currencies/uniswap",
-        "weight": 0.18
-      },
-      {
         "id": 20947,
         "name": "Sui",
         "symbol": "SUI",
         "url": "https://coinmarketcap.com/currencies/sui",
         "weight": 0.17
-      },
-      {
-        "id": 11419,
-        "name": "Gram (prev. Toncoin)",
-        "symbol": "GRAM",
-        "url": "https://coinmarketcap.com/currencies/gram",
-        "weight": 0.16
       },
       {
         "id": 4642,
@@ -174,18 +167,11 @@
         "weight": 0.15
       },
       {
-        "id": 3635,
-        "name": "Cronos",
-        "symbol": "CRO",
-        "url": "https://coinmarketcap.com/currencies/cronos",
-        "weight": 0.14
-      },
-      {
-        "id": 5994,
-        "name": "Shiba Inu",
-        "symbol": "SHIB",
-        "url": "https://coinmarketcap.com/currencies/shiba-inu",
-        "weight": 0.14
+        "id": 11419,
+        "name": "Gram (prev. Toncoin)",
+        "symbol": "GRAM",
+        "url": "https://coinmarketcap.com/currencies/gram",
+        "weight": 0.15
       },
       {
         "id": 22974,
@@ -195,6 +181,20 @@
         "weight": 0.14
       },
       {
+        "id": 3635,
+        "name": "Cronos",
+        "symbol": "CRO",
+        "url": "https://coinmarketcap.com/currencies/cronos",
+        "weight": 0.13
+      },
+      {
+        "id": 5994,
+        "name": "Shiba Inu",
+        "symbol": "SHIB",
+        "url": "https://coinmarketcap.com/currencies/shiba-inu",
+        "weight": 0.13
+      },
+      {
         "id": 3897,
         "name": "OKB",
         "symbol": "OKB",
@@ -202,24 +202,24 @@
         "weight": 0.12
       },
       {
+        "id": 24478,
+        "name": "Pepe",
+        "symbol": "PEPE",
+        "url": "https://coinmarketcap.com/currencies/pepe",
+        "weight": 0.12
+      },
+      {
         "id": 4705,
         "name": "PAX Gold",
         "symbol": "PAXG",
         "url": "https://coinmarketcap.com/currencies/pax-gold",
-        "weight": 0.12
+        "weight": 0.11
       },
       {
         "id": 30171,
         "name": "Ethena",
         "symbol": "ENA",
         "url": "https://coinmarketcap.com/currencies/ethena",
-        "weight": 0.12
-      },
-      {
-        "id": 24478,
-        "name": "Pepe",
-        "symbol": "PEPE",
-        "url": "https://coinmarketcap.com/currencies/pepe",
         "weight": 0.11
       },
       {
@@ -251,6 +251,13 @@
         "weight": 0.09
       },
       {
+        "id": 36507,
+        "name": "Pump.fun",
+        "symbol": "PUMP",
+        "url": "https://coinmarketcap.com/currencies/pump-fun",
+        "weight": 0.09
+      },
+      {
         "id": 35491,
         "name": "MemeCore",
         "symbol": "M",
@@ -262,20 +269,6 @@
         "name": "Pieverse",
         "symbol": "PIEVERSE",
         "url": "https://coinmarketcap.com/currencies/pieverse",
-        "weight": 0.09
-      },
-      {
-        "id": 33038,
-        "name": "Sky",
-        "symbol": "SKY",
-        "url": "https://coinmarketcap.com/currencies/sky",
-        "weight": 0.08
-      },
-      {
-        "id": 36507,
-        "name": "Pump.fun",
-        "symbol": "PUMP",
-        "url": "https://coinmarketcap.com/currencies/pump-fun",
         "weight": 0.08
       },
       {
@@ -284,6 +277,13 @@
         "symbol": "ASTER",
         "url": "https://coinmarketcap.com/currencies/aster",
         "weight": 0.08
+      },
+      {
+        "id": 33038,
+        "name": "Sky",
+        "symbol": "SKY",
+        "url": "https://coinmarketcap.com/currencies/sky",
+        "weight": 0.07
       },
       {
         "id": 34104,
@@ -307,6 +307,13 @@
         "weight": 0.07
       },
       {
+        "id": 13502,
+        "name": "Worldcoin",
+        "symbol": "WLD",
+        "url": "https://coinmarketcap.com/currencies/worldcoin-org",
+        "weight": 0.07
+      },
+      {
         "id": 6636,
         "name": "Polkadot",
         "symbol": "DOT",
@@ -314,17 +321,24 @@
         "weight": 0.07
       },
       {
+        "id": 1321,
+        "name": "Ethereum Classic",
+        "symbol": "ETC",
+        "url": "https://coinmarketcap.com/currencies/ethereum-classic",
+        "weight": 0.06
+      },
+      {
+        "id": 11841,
+        "name": "Arbitrum",
+        "symbol": "ARB",
+        "url": "https://coinmarketcap.com/currencies/arbitrum",
+        "weight": 0.06
+      },
+      {
         "id": 11092,
         "name": "Bitget Token",
         "symbol": "BGB",
         "url": "https://coinmarketcap.com/currencies/bitget-token-new",
-        "weight": 0.06
-      },
-      {
-        "id": 13502,
-        "name": "Worldcoin",
-        "symbol": "WLD",
-        "url": "https://coinmarketcap.com/currencies/worldcoin-org",
         "weight": 0.06
       },
       {
@@ -342,27 +356,6 @@
         "weight": 0.05
       },
       {
-        "id": 1321,
-        "name": "Ethereum Classic",
-        "symbol": "ETC",
-        "url": "https://coinmarketcap.com/currencies/ethereum-classic",
-        "weight": 0.05
-      },
-      {
-        "id": 11841,
-        "name": "Arbitrum",
-        "symbol": "ARB",
-        "url": "https://coinmarketcap.com/currencies/arbitrum",
-        "weight": 0.05
-      },
-      {
-        "id": 28321,
-        "name": "Polygon (prev. MATIC)",
-        "symbol": "POL",
-        "url": "https://coinmarketcap.com/currencies/polygon-ecosystem-token",
-        "weight": 0.05
-      },
-      {
         "id": 4269,
         "name": "GateToken",
         "symbol": "GT",
@@ -375,6 +368,13 @@
         "symbol": "MNT",
         "url": "https://coinmarketcap.com/currencies/mantle",
         "weight": 0.05
+      },
+      {
+        "id": 7186,
+        "name": "Pancake",
+        "symbol": "CAKE",
+        "url": "https://coinmarketcap.com/currencies/pancakeswap",
+        "weight": 0.04
       },
       {
         "id": 5690,
@@ -412,6 +412,13 @@
         "weight": 0.04
       },
       {
+        "id": 28321,
+        "name": "Polygon (prev. MATIC)",
+        "symbol": "POL",
+        "url": "https://coinmarketcap.com/currencies/polygon-ecosystem-token",
+        "weight": 0.04
+      },
+      {
         "id": 20396,
         "name": "Kaspa",
         "symbol": "KAS",
@@ -431,20 +438,6 @@
         "symbol": "LIT",
         "url": "https://coinmarketcap.com/currencies/lighter",
         "weight": 0.04
-      },
-      {
-        "id": 7950,
-        "name": "Flare",
-        "symbol": "FLR",
-        "url": "https://coinmarketcap.com/currencies/flare",
-        "weight": 0.03
-      },
-      {
-        "id": 7186,
-        "name": "Pancake",
-        "symbol": "CAKE",
-        "url": "https://coinmarketcap.com/currencies/pancakeswap",
-        "weight": 0.03
       },
       {
         "id": 2087,
@@ -475,17 +468,17 @@
         "weight": 0.03
       },
       {
+        "id": 22691,
+        "name": "Starknet",
+        "symbol": "STRK",
+        "url": "https://coinmarketcap.com/currencies/starknet-token",
+        "weight": 0.03
+      },
+      {
         "id": 38590,
         "name": "币安人生",
         "symbol": "币安人生",
         "url": "https://coinmarketcap.com/currencies/bianrensheng",
-        "weight": 0.03
-      },
-      {
-        "id": 16086,
-        "name": "BitTorrent [New]",
-        "symbol": "BTT",
-        "url": "https://coinmarketcap.com/currencies/bittorrent-new",
         "weight": 0.03
       },
       {
@@ -514,6 +507,13 @@
         "name": "OFFICIAL TRUMP",
         "symbol": "TRUMP",
         "url": "https://coinmarketcap.com/currencies/official-trump",
+        "weight": 0.02
+      },
+      {
+        "id": 7950,
+        "name": "Flare",
+        "symbol": "FLR",
+        "url": "https://coinmarketcap.com/currencies/flare",
         "weight": 0.02
       },
       {
@@ -552,13 +552,6 @@
         "weight": 0.02
       },
       {
-        "id": 4172,
-        "name": "Terra Classic",
-        "symbol": "LUNC",
-        "url": "https://coinmarketcap.com/currencies/terra-luna",
-        "weight": 0.02
-      },
-      {
         "id": 22861,
         "name": "Celestia",
         "symbol": "TIA",
@@ -594,20 +587,6 @@
         "weight": 0.02
       },
       {
-        "id": 6538,
-        "name": "Curve DAO Token",
-        "symbol": "CRV",
-        "url": "https://coinmarketcap.com/currencies/curve-dao-token",
-        "weight": 0.02
-      },
-      {
-        "id": 22691,
-        "name": "Starknet",
-        "symbol": "STRK",
-        "url": "https://coinmarketcap.com/currencies/starknet-token",
-        "weight": 0.02
-      },
-      {
         "id": 28081,
         "name": "SPX6900",
         "symbol": "SPX",
@@ -622,10 +601,10 @@
         "weight": 0.02
       },
       {
-        "id": 38892,
-        "name": "Stable",
-        "symbol": "STABLE",
-        "url": "https://coinmarketcap.com/currencies/stable",
+        "id": 16086,
+        "name": "BitTorrent [New]",
+        "symbol": "BTT",
+        "url": "https://coinmarketcap.com/currencies/bittorrent-new",
         "weight": 0.02
       },
       {
@@ -650,6 +629,13 @@
         "weight": 0.01
       },
       {
+        "id": 4172,
+        "name": "Terra Classic",
+        "symbol": "LUNC",
+        "url": "https://coinmarketcap.com/currencies/terra-luna",
+        "weight": 0.01
+      },
+      {
         "id": 38482,
         "name": "Falcon Finance",
         "symbol": "FF",
@@ -668,6 +654,13 @@
         "name": "Gnosis",
         "symbol": "GNO",
         "url": "https://coinmarketcap.com/currencies/gnosis-gno",
+        "weight": 0.01
+      },
+      {
+        "id": 6538,
+        "name": "Curve DAO Token",
+        "symbol": "CRV",
+        "url": "https://coinmarketcap.com/currencies/curve-dao-token",
         "weight": 0.01
       },
       {
@@ -704,17 +697,24 @@
         "symbol": "VIRTUAL",
         "url": "https://coinmarketcap.com/currencies/virtual-protocol",
         "weight": 0.01
+      },
+      {
+        "id": 38892,
+        "name": "Stable",
+        "symbol": "STABLE",
+        "url": "https://coinmarketcap.com/currencies/stable",
+        "weight": 0.01
       }
     ]
   },
   "status": {
-    "timestamp": "2026-12-18T03:29:20.964Z",
+    "timestamp": "2026-12-19T03:24:31.358Z",
     "error_code": "0",
     "error_message": "",
     "elapsed": 2,
     "credit_count": 1
   },
-  "synced_at": "2026-12-18T03:29:20.573Z",
+  "synced_at": "2026-12-19T03:24:31.129Z",
   "synced_by": "github-actions-daily-cron",
-  "synced_label_th": "18 ธ.ค. 2026 10:29 น. (เวลาไทย)"
+  "synced_label_th": "19 ธ.ค. 2026 10:24 น. (เวลาไทย)"
 }

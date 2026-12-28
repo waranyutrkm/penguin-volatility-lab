@@ -1,23 +1,23 @@
 {
   "data": {
-    "value": 99.44,
-    "value_24h_percentage_change": -0.31,
-    "last_update": "2026-12-27T03:40:00.000Z",
-    "next_update": "2026-12-27T03:45:00.000Z",
+    "value": 98,
+    "value_24h_percentage_change": -1.56,
+    "last_update": "2026-12-28T04:05:00.000Z",
+    "next_update": "2026-12-28T04:10:00.000Z",
     "constituents": [
       {
         "id": 1,
         "name": "Bitcoin",
         "symbol": "BTC",
         "url": "https://coinmarketcap.com/currencies/bitcoin",
-        "weight": 65.76
+        "weight": 65.69
       },
       {
         "id": 1027,
         "name": "Ethereum",
         "symbol": "ETH",
         "url": "https://coinmarketcap.com/currencies/ethereum",
-        "weight": 12.81
+        "weight": 12.85
       },
       {
         "id": 1839,
@@ -31,28 +31,28 @@
         "name": "XRP",
         "symbol": "XRP",
         "url": "https://coinmarketcap.com/currencies/xrp",
-        "weight": 3.39
+        "weight": 3.35
       },
       {
         "id": 5426,
         "name": "Solana",
         "symbol": "SOL",
         "url": "https://coinmarketcap.com/currencies/solana",
-        "weight": 2.37
+        "weight": 2.38
       },
       {
         "id": 1958,
         "name": "TRON",
         "symbol": "TRX",
         "url": "https://coinmarketcap.com/currencies/tron",
-        "weight": 1.81
+        "weight": 1.83
       },
       {
         "id": 32196,
         "name": "Hyperliquid",
         "symbol": "HYPE",
         "url": "https://coinmarketcap.com/currencies/hyperliquid",
-        "weight": 1.15
+        "weight": 1.16
       },
       {
         "id": 1437,
@@ -66,14 +66,14 @@
         "name": "UNUS SED LEO",
         "symbol": "LEO",
         "url": "https://coinmarketcap.com/currencies/unus-sed-leo",
-        "weight": 0.54
+        "weight": 0.56
       },
       {
         "id": 74,
         "name": "Dogecoin",
         "symbol": "DOGE",
         "url": "https://coinmarketcap.com/currencies/dogecoin",
-        "weight": 0.51
+        "weight": 0.5
       },
       {
         "id": 328,
@@ -195,13 +195,6 @@
         "weight": 0.12
       },
       {
-        "id": 30171,
-        "name": "Ethena",
-        "symbol": "ENA",
-        "url": "https://coinmarketcap.com/currencies/ethena",
-        "weight": 0.12
-      },
-      {
         "id": 3635,
         "name": "Cronos",
         "symbol": "CRO",
@@ -216,6 +209,13 @@
         "weight": 0.11
       },
       {
+        "id": 30171,
+        "name": "Ethena",
+        "symbol": "ENA",
+        "url": "https://coinmarketcap.com/currencies/ethena",
+        "weight": 0.11
+      },
+      {
         "id": 4705,
         "name": "PAX Gold",
         "symbol": "PAXG",
@@ -227,6 +227,13 @@
         "name": "Aave",
         "symbol": "AAVE",
         "url": "https://coinmarketcap.com/currencies/aave",
+        "weight": 0.1
+      },
+      {
+        "id": 36507,
+        "name": "Pump.fun",
+        "symbol": "PUMP",
+        "url": "https://coinmarketcap.com/currencies/pump-fun",
         "weight": 0.1
       },
       {
@@ -251,25 +258,11 @@
         "weight": 0.09
       },
       {
-        "id": 36507,
-        "name": "Pump.fun",
-        "symbol": "PUMP",
-        "url": "https://coinmarketcap.com/currencies/pump-fun",
-        "weight": 0.09
-      },
-      {
         "id": 38849,
         "name": "Pieverse",
         "symbol": "PIEVERSE",
         "url": "https://coinmarketcap.com/currencies/pieverse",
         "weight": 0.09
-      },
-      {
-        "id": 35491,
-        "name": "MemeCore",
-        "symbol": "M",
-        "url": "https://coinmarketcap.com/currencies/memecore",
-        "weight": 0.08
       },
       {
         "id": 33038,
@@ -283,6 +276,13 @@
         "name": "Morpho",
         "symbol": "MORPHO",
         "url": "https://coinmarketcap.com/currencies/morpho",
+        "weight": 0.07
+      },
+      {
+        "id": 35491,
+        "name": "MemeCore",
+        "symbol": "M",
+        "url": "https://coinmarketcap.com/currencies/memecore",
         "weight": 0.07
       },
       {
@@ -708,13 +708,13 @@
     ]
   },
   "status": {
-    "timestamp": "2026-12-27T03:44:23.433Z",
+    "timestamp": "2026-12-28T04:08:08.722Z",
     "error_code": "0",
     "error_message": "",
-    "elapsed": 3,
+    "elapsed": 2,
     "credit_count": 1
   },
-  "synced_at": "2026-12-27T03:44:23.140Z",
+  "synced_at": "2026-12-28T04:08:08.523Z",
   "synced_by": "github-actions-daily-cron",
-  "synced_label_th": "27 ธ.ค. 2026 10:44 น. (เวลาไทย)"
+  "synced_label_th": "28 ธ.ค. 2026 11:08 น. (เวลาไทย)"
 }
